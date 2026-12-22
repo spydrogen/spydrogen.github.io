@@ -3,7 +3,7 @@
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
 import katex from 'katex';import {Marked} from 'marked';
 const here=path.dirname(fileURLToPath(import.meta.url)),root=path.join(here,'..');
-const SITE='https://spydrogen.github.io',REPO='https://github.com/spydrogen',NAME='Pranav Girish Karthik';
+const SITE='https://spydrogen.github.io',NAME='Pranav Girish Karthik';
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const M=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const when=d=>{const[y,m]=d.split('-');return`${M[m-1]} ${y}`};
@@ -44,7 +44,7 @@ ${plus}
 <main id="main">
 ${body}
 </main>
-<footer><span>${NAME}</span><a href="${REPO}">GitHub</a></footer>
+<footer>${NAME}</footer>
 </div>
 <script src="/assets/site.js"></script>
 </body>
