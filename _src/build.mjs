@@ -1,9 +1,11 @@
 // Builds the site. From the repository root:  cd _src && npm install && npm run build
 // To add an article, put a .md file in _src/posts with the same header lines as the others. Maths: $...$ and $$...$$
-import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
 import katex from 'katex';import {Marked} from 'marked';
 const here=path.dirname(fileURLToPath(import.meta.url)),root=path.join(here,'..');
 const SITE='https://spydrogen.github.io',NAME='Pranav Girish Karthik';
+// A new address each time a file changes, so browsers never show an old copy
+const v=f=>f+'?v='+crypto.createHash('md5').update(fs.readFileSync(path.join(root,f))).digest('hex').slice(0,8);
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const M=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const when=d=>{const[y,m]=d.split('-');return`${M[m-1]} ${y}`};
@@ -34,7 +36,7 @@ const page=({title,desc,url,body,math,type='website'})=>`<!doctype html>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <script>try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preload" href="/assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-${math?'<link rel="stylesheet" href="/assets/katex/katex.min.css">\n':''}<link rel="stylesheet" href="/assets/style.css">
+${math?'<link rel="stylesheet" href="/assets/katex/katex.min.css">\n':''}<link rel="stylesheet" href="${v('/assets/style.css')}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -46,7 +48,7 @@ ${body}
 </main>
 <footer>${NAME}</footer>
 </div>
-<script src="/assets/site.js"></script>
+<script src="${v('/assets/site.js')}"></script>
 </body>
 </html>
 `;
