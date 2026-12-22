@@ -1,0 +1,10 @@
+<svg class="dia" viewBox="0 0 740 360" role="img" aria-label="{{alt}}">
+<defs><linearGradient id="sg" gradientUnits="userSpaceOnUse" x1="10" x2="730" y1="0" y2="0"><stop offset="0" stop-color="#3f8cff" stop-opacity="0"/><stop offset=".14" stop-color="#3f8cff"/><stop offset=".33" stop-color="#8f6bff"/><stop offset=".43" stop-color="#ffb41f"/><stop offset=".55" stop-color="#ff8a2a"/><stop offset=".68" stop-color="#ff4a3d"/><stop offset="1" stop-color="#ff4a3d"/></linearGradient></defs>
+<path fill="url(#sg)" d="M10 62C50 88 90 106 130 113C190 130 240 137 290 137H410C455 137 495 130 535 120C595 104 660 94 730 90V270C660 266 595 256 535 240C495 230 455 223 410 223H290C240 223 190 230 130 247C90 254 50 272 10 298Z"/>
+<path class="body" d="M72 180C160 178 225 162 300 146Q320 142 342 146C410 156 465 170 512 180C465 190 410 204 342 214Q320 218 300 214C225 198 160 182 72 180Z"/>
+<path class="cowl" d="M130 113C190 130 240 137 290 137H410C455 137 495 130 535 120M130 247C190 230 240 223 290 223H410C455 223 495 230 535 240"/>
+<g class="lead"><path d="M150 62L258 172"/><path d="M345 62L334 139"/><path d="M505 62L470 158"/><path d="M178 298L236 214"/><path d="M372 298L362 218"/><path d="M612 298L590 200"/></g>
+<g class="dot"><circle cx="258" cy="172" r="4.5"/><circle cx="334" cy="139" r="4.5"/><circle cx="470" cy="158" r="4.5"/><circle cx="236" cy="214" r="4.5"/><circle cx="362" cy="218" r="4.5"/><circle cx="590" cy="200" r="4.5"/></g>
+<g class="tx"><text x="140" y="48">Inlet body</text><text x="345" y="48">Fuel injection</text><text x="520" y="48">Nozzle</text>
+<text x="160" y="322">Supersonic<tspan x="160" dy="1.15em">compression</tspan></text><text x="378" y="322">Combustion</text><text x="612" y="322">Supersonic<tspan x="612" dy="1.15em">exhaust</tspan></text></g>
+</svg>

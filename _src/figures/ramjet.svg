@@ -1,0 +1,11 @@
+<svg class="dia" viewBox="0 0 740 400" role="img" aria-label="{{alt}}">
+<defs><linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="14" x2="730" y1="0" y2="0"><stop offset="0" stop-color="#3f8cff" stop-opacity="0"/><stop offset=".16" stop-color="#3f8cff"/><stop offset=".36" stop-color="#8f6bff"/><stop offset=".45" stop-color="#ffb41f"/><stop offset=".58" stop-color="#ff8a2a"/><stop offset=".73" stop-color="#ff4a3d"/><stop offset=".88" stop-color="#ff5f7e"/><stop offset="1" stop-color="#ff5f7e" stop-opacity=".45"/></linearGradient></defs>
+<path fill="url(#rg)" d="M14 122L150 130C190 114 230 108 275 108H430C475 108 505 152 545 152C590 152 630 136 680 132H730V268H680C630 264 590 248 545 248C505 248 475 292 430 292H275C230 292 190 286 150 270L14 278Z"/>
+<path class="body" d="M70 200L268 146Q276 144 284 146L326 156Q332 158 332 164V236Q332 242 326 244L284 254Q276 256 268 254Z"/>
+<path class="cowl" d="M150 130C190 114 230 108 275 108H430C475 108 505 152 545 152C590 152 630 136 680 132M150 270C190 286 230 292 275 292H430C475 292 505 248 545 248C590 248 630 264 680 268"/>
+<path class="fh" d="M370 151L354 160L370 169M370 191L354 200L370 209M370 231L354 240L370 249"/>
+<g class="lead"><path d="M82 82L146 148"/><path d="M262 58L306 134"/><path d="M434 58L383 160"/><path d="M612 82L545 176"/><path d="M140 326L236 262"/><path d="M400 326L425 224"/><path d="M632 326L640 214"/></g>
+<g class="dot"><circle cx="146" cy="148" r="4.5"/><circle cx="306" cy="134" r="4.5"/><circle cx="383" cy="160" r="4.5"/><circle cx="545" cy="176" r="4.5"/><circle cx="236" cy="262" r="4.5"/><circle cx="425" cy="224" r="4.5"/><circle cx="640" cy="214" r="4.5"/></g>
+<g class="tx"><text x="72" y="44">Inlet<tspan x="72" dy="1.15em">(M&gt;1)</tspan></text><text x="246" y="44">Fuel injection</text><text x="446" y="44">Flame holder</text><text x="626" y="44">Nozzle<tspan x="626" dy="1.15em">(M=1)</tspan></text>
+<text x="130" y="350">Compression<tspan x="130" dy="1.15em">(M&lt;1)</tspan></text><text x="396" y="350">Combustion<tspan x="396" dy="1.15em">chamber</tspan></text><text x="632" y="350">Exhaust<tspan x="632" dy="1.15em">(M&gt;1)</tspan></text></g>
+</svg>
